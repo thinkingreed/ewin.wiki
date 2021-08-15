@@ -1,3 +1,3 @@
-# Public functions for macros
+# Javascript macros
 
 ## insertText
