@@ -1,11 +1,11 @@
 [Edit](#Edit)
 
-[insertString(insStr)](#insertString(insStr))
+[insertString(insStr)](#insertString)
 
-[insertString_2](#insertString_2(insStr))
+[insertString_2(insStr)](#insertString_2insStr)
 
 # Edit
-## insertString(insStr)
+## insertString_1
 Inserts a string at the cursor position in the editor.
 
 | Param  | Type                | Description  |
@@ -19,6 +19,21 @@ Inserts a string at the cursor position in the editor.
 | Param  | Type                | Description  |
 | ------ | ------------------- | ------------ |
 | insStr | <code>string</code> | Insert string|
+
+## insertString_3
+Inserts a string at the cursor position in the editor.
+
+| Param  | Type                | Description  |
+| ------ | ------------------- | ------------ |
+| insStr | <code>string</code> | Insert string|
+
+## insertString
+Inserts a string at the cursor position in the editor.
+
+| Param  | Type                | Description  |
+| ------ | ------------------- | ------------ |
+| insStr | <code>string</code> | Insert string|
+
 
 
 
