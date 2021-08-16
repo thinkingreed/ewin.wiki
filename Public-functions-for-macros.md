@@ -1,13 +1,14 @@
 [Edit](#Edit)
+[insertString(insStr): void](#insertString)
 
-[insertString(insStr)](#insertString)
+[GetString()](#GetString)
 
-[insertString_2(insStr)](#insertString_2insStr)
+[getSelectedString(): string](#getSelectedString)
 
 
 # Edit
 ## insertString
-**<code>function insertString(insStr)</code>**
+**<code>function insertString(insStr): void</code>**
 
 Inserts a string at the cursor position in the editor.
 
@@ -15,9 +16,15 @@ Inserts a string at the cursor position in the editor.
 | ------ | ------------------- | ------------ |
 | insStr | <code>string</code> | Insert string|
 
-## insertString_2(insStr)
-Inserts a string at the cursor position in the editor.
+# GetString
 
-| Param  | Type                | Description  |
+## getSelectedString
+**<code>function getSelectedString(): string</code>**
+
+Gets the character string selected in the editor.
+
+| returns| Type                | Description  |
 | ------ | ------------------- | ------------ |
-| insStr | <code>string</code> | Insert string|
+|   ―    | <code>string</code> | Selected string|
+
+* If the string is not selected, the empty string "" will be acquired.
