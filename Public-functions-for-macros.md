@@ -2,7 +2,9 @@
 
 [insertString(insStr)](#insertString)
 
-[insertString_2(insStr)](#insertString_2(insStr))
+[insertString_2(insStr)](#insertString_2 insStr)
+
+[insertString_2(insStr)](#insertString_2 insStr)
 
 # Edit
 ## insertString_1
@@ -27,7 +29,7 @@ Inserts a string at the cursor position in the editor.
 | ------ | ------------------- | ------------ |
 | insStr | <code>string</code> | Insert string|
 
-## insertString
+## insertString(insStr)
 Inserts a string at the cursor position in the editor.
 
 | Param  | Type                | Description  |
