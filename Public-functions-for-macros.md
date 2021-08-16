@@ -1,8 +1,8 @@
 [Edit](#Edit)
 
-[insertString](#insertString)
+[insertString(insStr)](#insertString(insStr))
 
-[insertString_2](#insertString_2)
+[insertString_2](#insertString_2(insStr))
 
 # Edit
 ## insertString(insStr)
