@@ -1,9 +1,7 @@
-[Edit](#Edit)
-[insertString(insStr): void](#insertString)
-
-[GetString()](#GetString)
-
-[getSelectedString(): string](#getSelectedString)
+- [Edit](#edit)
+  - [insertString](#insertstring)
+- [GetString](#getstring)
+  - [getSelectedString](#getselectedstring)
 
 
 # Edit
