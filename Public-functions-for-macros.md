@@ -7,7 +7,7 @@
 
 # Edit
 ## insertString
-<code>function insertString(insStr)</code> 
+**<code>function insertString(insStr)</code>**
 
 Inserts a string at the cursor position in the editor.
 
