@@ -2,7 +2,7 @@
 
 [insertString(insStr)](#insertString)
 
-[insertString_2(insStr)](#insertString_2insStr)
+[insertString_2(insStr)](#insertString_2(insStr))
 
 # Edit
 ## insertString_1
