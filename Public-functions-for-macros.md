@@ -56,7 +56,9 @@ Searches for all character strings under the specified conditions.
 Search conditions(Default configuration)
 ```json
 {
-    caseSens: true,  // Case sensitive
-    regex: false,    // Regex
+    caseSens: true,
+    regex: false,
 }
 ```
+caseSens:Case sensitive
+regex:Regex
