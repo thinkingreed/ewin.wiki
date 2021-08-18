@@ -48,10 +48,10 @@ Gets all the strings in the editor.
 
 Searches for all character strings under the specified conditions.
 
-| Param          | Type                | Description  |
-| ------         | ------------------- | ------------ |
-|   searchStr    | <code>string</code> | Search string   |
-|   searchConditions    | <code>object</code> | Search conditions   |
+| Param            | Type                | Description         |
+| ------           | ------------------- | ------------        |
+| searchStr        | <code>string</code> | Search string       |
+| searchConditions | <code>object</code> | Search conditions   |
 
 Search conditions(Default configuration)
 ```json
@@ -60,5 +60,8 @@ Search conditions(Default configuration)
     regex: false,
 }
 ```
-caseSens:Case sensitive
-regex:Regex
+caseSens(bool):Case sensitive:bool 
+
+regex(bool):Regex 
+
+* If omitted, the default value of the type is used.
