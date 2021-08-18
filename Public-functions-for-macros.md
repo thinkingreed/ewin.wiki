@@ -53,14 +53,14 @@ Searches for all character strings under the specified conditions.
 | searchStr        | <code>string</code> | Search string       |
 | searchConditions | <code>object</code> | Search conditions   |
 
-Search conditions(Default configuration)
+Search conditions
 ```json
 {
-    caseSens: true,
-    regex: false,
+    "caseSens": true,
+    "regex": false,
 }
 ```
-caseSens(bool):Case sensitive:bool 
+caseSens(bool):Case sensitive
 
 regex(bool):Regex 
 
