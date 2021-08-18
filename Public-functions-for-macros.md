@@ -64,4 +64,4 @@ caseSens(bool):Case sensitive
 
 regex(bool):Regex 
 
-* If omitted, the default value of the type is used.
+* If you omit the item, the default value of the type is used.
