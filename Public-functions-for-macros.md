@@ -53,7 +53,7 @@ Searches for all character strings under the specified conditions.
 | searchStr        | <code>string</code> | Search string       |
 | searchConditions | <code>object</code> | Search conditions   |
 
-Search conditions
+Search conditions(example)
 ```json
 {
     "caseSens": true,
