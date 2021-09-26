@@ -82,7 +82,7 @@
   { key: 'ctrl+e',     cmd: 'encoding',            when: 'editorFocus'},
   { key: 'alt+w',      cmd: 'closeAllFile',        when: 'editorFocus'},
   { key: 'alt+right',  cmd: 'switchTabRight',      when: 'editorFocus'},
-  { key: 'alt+left',   cmd: 'switchTabLeft',      when: 'editorFocus'},
+  { key: 'alt+left',   cmd: 'switchTabLeft',       when: 'editorFocus'},
 
   /* key record */
   { key: 'shift+F1',   cmd: 'startEndRecordKey',   when: 'editorFocus'},
