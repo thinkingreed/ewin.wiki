@@ -23,7 +23,7 @@
      // find
          find, findNext, findBack, replace, moveLine, grep
      // file
-         newTab, nextTab, openFile, encoding, closeFile, closeAllFile, saveFile
+         newTab, switchTabRight, switchTabLight, openFile, encoding, closeFile, closeAllFile, saveFile
      // key record・mouse
          startEndRecordKey, execRecordKey, mouseOpeSwitch
      // menu
@@ -78,10 +78,11 @@
   { key: 'ctrl+w',     cmd: 'closeFile',           when: 'allFocus'},
   { key: 'ctrl+n',     cmd: 'newTab',              when: 'editorFocus'},
   { key: 'ctrl+o',     cmd: 'openFile',            when: 'editorFocus'},
-  { key: 'ctrl+q',     cmd: 'nextTab',             when: 'editorFocus'},
+  { key: 'ctrl+s',     cmd: 'saveFile',            when: 'editorFocus'},
   { key: 'ctrl+e',     cmd: 'encoding',            when: 'editorFocus'},
   { key: 'alt+w',      cmd: 'closeAllFile',        when: 'editorFocus'},
-  { key: 'ctrl+s',     cmd: 'saveFile',            when: 'editorFocus'},
+  { key: 'alt+right',  cmd: 'switchTabRight',      when: 'editorFocus'},
+  { key: 'alt+left',   cmd: 'switchTabLeft',      when: 'editorFocus'},
 
   /* key record */
   { key: 'shift+F1',   cmd: 'startEndRecordKey',   when: 'editorFocus'},

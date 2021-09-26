@@ -49,19 +49,25 @@
 
 ```
    [User keys]
-   ; PC special keys: Shift- Up, Down, Right, Left, Home, End, F1..F4
-   User1=840,0,$1B[2A
-   User2=848,0,$1B[2B
-   User3=845,0,$1B[2C
-   User4=843,0,$1B[2D
-   User5=839,0,$1B[2H
-   User6=847,0,$1B[2F
-   User7=571,0,$1B[2P
-   User8=572,0,$1B[2Q
-   User9=573,0,$1B[2R
-   User10=574,0,$1B[2S
+; PC special keys: Shift- Up, Down, Right, Left, Home, End
+User1=840,0,$1B[2A
+User2=848,0,$1B[2B
+User3=845,0,$1B[2C
+User4=843,0,$1B[2D
+User5=839,0,$1B[2H
+User6=847,0,$1B[2F
 
-   ; PC special keys: Ctrl- Home, End
-   User11=1351,0,$1B[5H
-   User12=1359,0,$1B[5F
+; PC special keys: F1..F4 
+User7=571,0,$1B[2P
+User8=572,0,$1B[2Q
+User9=573,0,$1B[2R
+User10=574,0,$1B[2S
+
+; PC special keys: Ctrl- Home, End
+User11=1351,0,$1B[5H
+User12=1359,0,$1B[5F
+
+; PC special keys: Alt- Right, Left
+User13=2381,0,$1B[3C
+User14=2379,0,$1B[3D
 ```
