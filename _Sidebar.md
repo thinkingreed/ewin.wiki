@@ -1,3 +1,4 @@
+  * [[Sample image]]
   * [[Setting]]
   * [[Key binding]]
   * [[Public functions for macros]]
