@@ -1,3 +1,4 @@
+  * [[Home]]
   * [[Sample images]]
   * [[Setting]]
   * [[Key binding]]
