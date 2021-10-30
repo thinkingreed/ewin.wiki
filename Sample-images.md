@@ -19,3 +19,15 @@
 3. Direct editing of file path, mouse click, candidate display with Tab
 4. Enter to move directories or open files
   ![Open file](assets/img/open_file.gif 'open_file')
+
+  - **Context menu(Right click menu)**  
+  - The following are the default settings. The display function can be customized by editing the setting file.
+1. Input Right click
+2. When not string selected, paste, select all, macro (js macro) can be selected.
+3. The contents of the string input macro are written in pure JavaScript.
+4. When the string is selected, you can select cut, copy, paste, convert, format, and macro (js macro).
+5. You can operate the file by entering the right-click menu on the file in the header.
+![Context menu](assets/img/context_menu.gif 'context_menu')
+
+ 
+ 
