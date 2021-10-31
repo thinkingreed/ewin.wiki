@@ -1,7 +1,7 @@
-## Sample images
+## Functional images
 
 - **Initial display**  
-  ![initial](assets/img/init.png 'initial')
+  ![initial](assets/img/initial.gif 'initial')
   
 - **Help**  
 1. Input F1

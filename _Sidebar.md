@@ -1,5 +1,5 @@
   * [[Home]]
-  * [[Sample images]]
+  * [[Functional images]]
   * [[Setting]]
   * [[Key binding]]
   * [[Public functions for macros]]
