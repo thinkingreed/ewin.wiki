@@ -3,6 +3,6 @@
   * [[Setting]]
   * [[Key binding]]
   * [[Public functions for macros]]
-  * [[Using via Tera Term]]
+  * [[How to use via Tera Term]]
 
 
