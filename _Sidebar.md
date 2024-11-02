@@ -1,4 +1,5 @@
   * [[Home]]
+  * [[Privacy Policy]]
   * [[Functional images]]
   * [[Setting]]
   * [[Key binding]]
